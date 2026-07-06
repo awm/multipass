@@ -1,0 +1,2 @@
+Hardware designs within the hardware/ directory are covered under the terms of the CERN-OHL-P-2.0 license (see
+CERN-OHL-P-2.0.txt).  All other content is covered under the terms of the MIT license (see MIT.txt).
