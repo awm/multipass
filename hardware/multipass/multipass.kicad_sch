@@ -1,0 +1,613 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0f925252-29fd-470d-aed5-78176dad4b95")
+	(paper "A4")
+	(title_block
+		(title "Multipass")
+		(date "@{vcscommitdate()}")
+		(rev "0.0.1")
+		(company "@{vcsauthor()} <@{vcsauthoremail()}>")
+		(comment 1 "${VCSHASH}")
+		(comment 2 "SPDX-License-Identifier: CERN-OHL-P-2.0")
+		(comment 4 "Variant: ${VARIANT}")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 101.6 44.45) (xy 127 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "147f560c-e67c-482f-9bb9-b531bc7515b9")
+	)
+	(wire
+		(pts
+			(xy 165.1 41.91) (xy 190.5 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "277dbf8e-3294-4a36-8e04-d6c5fd01effb")
+	)
+	(wire
+		(pts
+			(xy 165.1 44.45) (xy 190.5 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fc079d2-4fad-43ea-a915-82690f71a083")
+	)
+	(bus
+		(pts
+			(xy 165.1 92.71) (xy 190.5 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ed84aba-1860-4cc2-b93d-4f7ff4bd8735")
+	)
+	(wire
+		(pts
+			(xy 101.6 54.61) (xy 127 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55901d96-e4d6-4222-b834-a65242b2808e")
+	)
+	(wire
+		(pts
+			(xy 101.6 46.99) (xy 127 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58b8aadf-1273-400f-8d10-220f026dc1bb")
+	)
+	(wire
+		(pts
+			(xy 101.6 57.15) (xy 127 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63f87eb4-0af1-42b1-b2df-123d9a70f3e0")
+	)
+	(bus
+		(pts
+			(xy 101.6 101.6) (xy 127 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79ba2dc6-0484-4447-a270-a0ae14ba34d2")
+	)
+	(wire
+		(pts
+			(xy 165.1 95.25) (xy 190.5 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b773e02a-95b3-4ac2-b537-36ab72dfa870")
+	)
+	(wire
+		(pts
+			(xy 101.6 59.69) (xy 127 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3587c25-c721-4c5e-bc00-58d378acbe55")
+	)
+	(wire
+		(pts
+			(xy 101.6 41.91) (xy 127 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3f2d5ac-29c0-4bbb-a903-565c4b8efe2d")
+	)
+	(bus
+		(pts
+			(xy 101.6 49.53) (xy 127 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef05393c-6500-438a-8c19-705f6ef28f5c")
+	)
+	(sheet
+		(at 63.5 38.1)
+		(size 38.1 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "40647cbb-803b-4347-b74b-a54960a43016")
+		(property "Sheetname" "Display"
+			(at 63.5 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display.kicad_sch"
+			(at 63.5 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FRONT_BUSY" output
+			(at 101.6 59.69 0)
+			(uuid "185d8b5e-a05c-4219-bf8e-7779713a37b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MODE" input
+			(at 101.6 41.91 0)
+			(uuid "1fab5de7-b923-46a0-9ad8-3e389752f03d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP_SPI{SPI}" bidirectional
+			(at 101.6 49.53 0)
+			(uuid "d709b3df-a6f7-4b5a-97ce-a493674381bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{FRONT_CS}" input
+			(at 101.6 54.61 0)
+			(uuid "3f48be17-97b5-44e3-98b2-5fe45c7205f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{FRONT_RESET}" input
+			(at 101.6 57.15 0)
+			(uuid "c2612399-49b5-47dc-b6ea-11545a9e7be9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR" input
+			(at 101.6 44.45 0)
+			(uuid "b4fab85b-59d2-418e-825e-b8bbf1d8aad3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{FAULT}" output
+			(at 101.6 46.99 0)
+			(uuid "546aa98c-c067-4a90-9be7-57e9031273c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "multipass"
+				(path "/0f925252-29fd-470d-aed5-78176dad4b95"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 88.9)
+		(size 38.1 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "74db68ea-9def-4dad-875b-cf296fb6f240")
+		(property "Sheetname" "Sensors"
+			(at 63.5 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 63.5 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SENSOR_IO{D[0..5],A[0..1]}" bidirectional
+			(at 101.6 101.6 0)
+			(uuid "670a0a5e-0d96-4b18-a393-dfb4c5f9613a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "multipass"
+				(path "/0f925252-29fd-470d-aed5-78176dad4b95"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 88.9)
+		(size 38.1 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "80ea66a9-ae1b-4085-b6ac-0f689d3dda0e")
+		(property "Sheetname" "USB"
+			(at 190.5 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 190.5 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB{USB}" bidirectional
+			(at 190.5 92.71 180)
+			(uuid "42ee275c-6a30-4b7c-9673-19f29e3cea89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PLUGGED" output
+			(at 190.5 95.25 180)
+			(uuid "18ddb46b-84fb-4e31-9bba-c0adde59b33b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "multipass"
+				(path "/0f925252-29fd-470d-aed5-78176dad4b95"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 38.1)
+		(size 38.1 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aeea0623-7cac-4232-95f8-fcb265853b13")
+		(property "Sheetname" "Power"
+			(at 190.5 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 190.5 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "~{CHARGING}" output
+			(at 190.5 41.91 180)
+			(uuid "8e08fcd9-0adb-4f8d-b8c9-55de8d6d1caf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BAT_LVL" passive
+			(at 190.5 44.45 180)
+			(uuid "61169a5b-f095-4a4d-9853-49507b0ec509")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "multipass"
+				(path "/0f925252-29fd-470d-aed5-78176dad4b95"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 38.1)
+		(size 38.1 88.9)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c4ffa26f-e7f4-4465-8fc9-993450f209cb")
+		(property "Sheetname" "MCU"
+			(at 127 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 127 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB{USB}" bidirectional
+			(at 165.1 92.71 0)
+			(uuid "46256a51-9809-4e6d-b016-15f895c76f94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP0_BUSY" input
+			(at 127 59.69 180)
+			(uuid "b1174f6f-33de-4902-8caf-a1654ed0f39e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_MODE" output
+			(at 127 41.91 180)
+			(uuid "462f8d1b-6fb4-4cdd-9191-600b43e2b42b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_SPI{SPI}" bidirectional
+			(at 127 49.53 180)
+			(uuid "80580ff2-47cb-46ed-9721-994564141b48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{DISP0_CS}" output
+			(at 127 54.61 180)
+			(uuid "e42d8e01-7a31-43e2-83b9-bd689b11b359")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{DISP0_RESET}" output
+			(at 127 57.15 180)
+			(uuid "9b300f2b-38bb-4d78-b91c-7ef6336f75cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PLUGGED" input
+			(at 165.1 95.25 0)
+			(uuid "09158f89-a2a4-4e22-b3b6-7f3f7cf9cd19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{CHARGING}" input
+			(at 165.1 41.91 0)
+			(uuid "9d0514fd-9590-478a-a7d9-ccb883a21c3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BAT_LVL" passive
+			(at 165.1 44.45 0)
+			(uuid "a5bff4d3-23d7-4417-8c0b-d76a719ecb1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP_PWR" output
+			(at 127 44.45 180)
+			(uuid "fe517188-09d2-48de-80e3-a92360b4235d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{DISP_FAULT}" input
+			(at 127 46.99 180)
+			(uuid "cd770808-da7b-4c9f-86ce-65f004b1f1e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SENSOR_IO{D[0..5],A[0..1]}" bidirectional
+			(at 127 101.6 180)
+			(uuid "5a8c7605-6681-408c-a3e3-7bc61855eaf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "multipass"
+				(path "/0f925252-29fd-470d-aed5-78176dad4b95"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
